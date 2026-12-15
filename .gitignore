@@ -1,0 +1,13 @@
+# Estado local do Obsidian (muda a cada uso, específico de cada PC)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# Chave de API e certificado do plugin Local REST API: nunca versionar
+.obsidian/plugins/obsidian-local-rest-api/data.json
+
+# Lixeira do Obsidian e arquivos de sistema
+.trash/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,109 @@
+{
+  "source_sha256": "e5b7ea70f80682c9e90867e5d40352524d5185ee80b02f9074490f36e271ad12",
+  "modules": [
+    {
+      "id": "frontend/00",
+      "arquivo": "00.md",
+      "titulo": "Filosofia e prioridades",
+      "quando": "Sempre que houver trabalho de interface",
+      "sha256": "8cd812acd7e93b47421df687bf851e89a69ffde83df05d2541261a47cff7e169",
+      "chars": 1207
+    },
+    {
+      "id": "frontend/01",
+      "arquivo": "01.md",
+      "titulo": "Como o navegador trabalha (base de toda decisão de performance)",
+      "quando": "Sempre que houver trabalho de interface",
+      "sha256": "2a0b91bc1c7dbecfdd7fedd87880e88121fca9ec2ba36065cbfb1762d795d230",
+      "chars": 1491
+    },
+    {
+      "id": "frontend/02",
+      "arquivo": "02.md",
+      "titulo": "Métricas, orçamento e medição",
+      "quando": "Sempre que houver trabalho de interface",
+      "sha256": "a82f48a781c1b70e4f8d50148eb88b1a8ecd7e86fcf14422c4df6cec62516a8d",
+      "chars": 1435
+    },
+    {
+      "id": "frontend/03",
+      "arquivo": "03.md",
+      "titulo": "Política de animação e movimento",
+      "quando": "Animação, transição, expansão, movimento ou interação animada",
+      "sha256": "21190fc917ade34cef65bb84542a13d8cff2becfe7089d245fee6c8ca4fe4436",
+      "chars": 6591
+    },
+    {
+      "id": "frontend/04",
+      "arquivo": "04.md",
+      "titulo": "HTML semântico e acessibilidade",
+      "quando": "Sempre que houver trabalho de interface",
+      "sha256": "960bb126b270d7b06f8a2b66bf45455cea8eb4039b7bad1ddcf81c1ba3e9d118",
+      "chars": 1192
+    },
+    {
+      "id": "frontend/05",
+      "arquivo": "05.md",
+      "titulo": "CSS profissional",
+      "quando": "CSS, layout, responsividade ou estilização",
+      "sha256": "fa3ff519c8dd0764df86614a379597c16c6406ae3a1f37d5bd0990eb9405f30f",
+      "chars": 1169
+    },
+    {
+      "id": "frontend/06",
+      "arquivo": "06.md",
+      "titulo": "Tailwind CSS (quando o projeto usa)",
+      "quando": "O projeto usa Tailwind CSS",
+      "sha256": "be4bf9c42b521719fbff686b858f540b4f1bade9f31b22af3b3204fa48a75e55",
+      "chars": 1127
+    },
+    {
+      "id": "frontend/07",
+      "arquivo": "07.md",
+      "titulo": "Arquitetura React",
+      "quando": "O projeto usa React (incluindo Next.js)",
+      "sha256": "b159fa2ae036afe189e92e1e600b178d9757ef2f71d56878a7d84861d7954af0",
+      "chars": 4131
+    },
+    {
+      "id": "frontend/08",
+      "arquivo": "08.md",
+      "titulo": "TypeScript",
+      "quando": "O frontend usa TypeScript",
+      "sha256": "3b6dbfdff53c657be1ac9e82b73a9e42b772bc2ce1b049f0e40e307d5a026d2c",
+      "chars": 909
+    },
+    {
+      "id": "frontend/09",
+      "arquivo": "09.md",
+      "titulo": "Gambiarras típicas de frontend e a correção estrutural",
+      "quando": "Sempre que houver trabalho de interface",
+      "sha256": "742ee1454c610b918a1895fe9d722798f5b344e07b549f3062d5bdfb4ebc6b67",
+      "chars": 1793
+    },
+    {
+      "id": "frontend/10",
+      "arquivo": "10.md",
+      "titulo": "Aparelhos limitados e economia de energia",
+      "quando": "Dispositivos limitados, mobile ou custo de CPU/bateria",
+      "sha256": "2239a537d3f394f86e0fd000919cf49cab6a86c76cef0fd8081a71f673131e23",
+      "chars": 894
+    },
+    {
+      "id": "frontend/11",
+      "arquivo": "11.md",
+      "titulo": "Testes e prevenção de regressões",
+      "quando": "Sempre que houver trabalho de interface",
+      "sha256": "b7dbdee90868bc7e9b08072321a7672026315ebd56a6330d1e7133ee23977800",
+      "chars": 725
+    },
+    {
+      "id": "frontend/12",
+      "arquivo": "12.md",
+      "titulo": "Checklist do plano frontend (o que o Arquiteto entrega)",
+      "quando": "Sempre que houver trabalho de interface",
+      "sha256": "1fa4bd8561993ff0ead57479f22da2451d36ada41e905381f798566fa9b91afc",
+      "chars": 897
+    }
+  ]
+}
